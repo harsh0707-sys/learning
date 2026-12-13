@@ -1,0 +1,74 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+#main{
+    height: 100%;
+    width: 100%;
+    background-color: black;
+    font-family: Arial, Helvetica, sans-serif; 
+}
+#nav{
+    width: 100%;
+    height: 80px;
+    background-color: rgb(44, 43, 41);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+#nav h4{
+    color: white;
+    font-weight: 400;
+}
+#centre{
+    height:80% ;
+    width: 100%;
+    background-color: black ;
+    text-align: center;
+   
+    padding: 50px;
+    
+    
+}
+#centre h1{
+    color: white;
+    font-size: 60px;
+    font-weight: 600;
+    
+}
+#centre p{
+    color: white;
+    font-size: 30px;
+    font-weight: 300;
+    
+}
+#links{
+    display:flex ;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+#links button{
+    background-color: royalblue;
+    color: white;
+    padding: 13px 20px;
+    border-radius: 50px;
+    border: none;
+}
+#bg{
+    height: 80%;
+    width: 100%;
+    background-image: url(./Apple-iPhone-17-Pro-camera-close-up-250909-lp.jpg.og.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+
+   
+}

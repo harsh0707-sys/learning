@@ -1,3 +1,4 @@
+
 *{
     margin: 0;
     padding: 0;
@@ -7,4 +8,32 @@
 html,body{
     height: 100%;
     width: 100%;
+}
+#parent{
+    height: 100%;
+    width: 100%;
+    background-color: black;
+    display: flex;
+    /* control over y-axis */
+    align-items: center;
+    /* control over x-axis */
+    justify-content: space-evenly;
+}
+
+#box1{
+    height: 100px;
+    width: 100px;
+    background-color: rgb(68, 52, 52);
+}
+
+#box2{
+    height: 100px;
+    width: 100px;
+    background-color: rgb(70, 14, 14);
+}
+
+#box3{
+    height: 100px;
+    width: 100px;
+    background-color: rgb(40, 11, 84);
 }
