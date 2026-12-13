@@ -17,23 +17,32 @@ html,body{
     /* control over y-axis */
     align-items: center;
     /* control over x-axis */
-    justify-content: space-evenly;
+    /* justify-content: space-evenly; */
+    /* flex-direction: column; */
+    flex-wrap: nowrap;
+    overflow: auto;
+   
 }
 
 #box1{
     height: 100px;
     width: 100px;
     background-color: rgb(68, 52, 52);
+    border:3px solid white;
+    
 }
 
 #box2{
     height: 100px;
     width: 100px;
     background-color: rgb(70, 14, 14);
+    border:  3px solid white;
 }
 
 #box3{
     height: 100px;
     width: 100px;
     background-color: rgb(40, 11, 84);
+    border: 3px solid white;
+     flex-shrink: 0;
 }
