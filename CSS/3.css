@@ -1,0 +1,38 @@
+@font-face {
+    font-family: f1;
+    src: url(./Nightcore\ Demo.ttf);
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+#main{
+    height: 100%;
+    width: 100%;
+    background-image: url(./photo-1503376780353-7e6692767b70.avif);
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding: 80px;
+}
+h1{
+    font-size: 100px ;
+    color: red;
+    font-family: f1;
+    font-weight: 900;
+}
+button{
+    font-size: 20px;
+    padding: 20px 40px;
+    color: white;
+    background-color: #06395B;
+    font-weight: 400;
+    border-radius:20px ;
+
+
+}

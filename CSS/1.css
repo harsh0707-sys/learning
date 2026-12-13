@@ -1,0 +1,65 @@
+@font-face{
+    font-family: horror;
+    src:url(./Shadow\ of\ the\ Deads\ Over.ttf)
+}
+@font-face {
+    font-family:batman ;
+    src: url(./Nightcore\ Demo.ttf);
+}
+@font-face {
+    font-family: A;
+    src: url(./NeueMachina-Regular.woff2);
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+h1{
+    color: rgb(162, 118, 118);
+    background-color: rgb(12, 1, 1);
+    font-size: 100px;
+    font-family:Arial, Helvetica, sans-serif ;
+    font-weight: 900;
+    font-style: italic;
+    text-align: center;
+    text-transform: lowercase;
+    
+}
+p{
+    color: red;
+    font-size: 100px;
+    font-style: oblique;
+    font-family: batman;
+    background-color: black;
+} 
+#hero{
+    color: lightblue;
+    font-family: A;
+}
+#love{
+    color: blueviolet;
+    font-family: batman;
+}
+.lnct{
+    color: royalblue;
+}
+h2,h3{
+     font-size: 100px;
+    
+    font-weight: 900;
+    font-style: italic;
+    text-align: center;
+    text-transform: uppercase;
+    background-color: rgb(44, 22, 22);
+    font-family:horror;
+}
+#box{
+    height: 100px;
+    width: 100px;
+    background-color: blue;
+}

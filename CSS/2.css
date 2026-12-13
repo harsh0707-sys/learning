@@ -1,0 +1,92 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+#box1{
+    height: 100px;
+    width: 100px;
+    background:linear-gradient(to bottom ,rgba(65, 33, 97, 0.666) , rgb(125, 34, 45),  red);
+}
+#box2{
+    height: 100px;
+    width: 100px;
+    background: linear-gradient(to right bottom, red 10%,rgb(81, 46, 46)80%,blue );
+}
+.box3{
+    height: 200px;
+    width: 200px;
+    background:radial-gradient(white 10%, rgb(24, 15, 2)50%,blue );
+}
+.box4{
+    height: 200px;
+    width: 200px;
+    background: conic-gradient(red,blue,yellow,red);
+}
+#outer{
+height: 200px;
+    width: 200px;
+    background-color: blueviolet;
+}
+#inner{
+    height: 80%;
+    width: 80%;
+    background-color: black;
+}
+    #main{
+        
+        height: 100%;
+        width: 100%;
+        background-color: royalblue;
+        background-image:url(./photo-1503376780353-7e6692767b70.avif);
+        background-size: cover;
+        background-position: center;
+    }
+     #main1{
+height: 100%;
+        width: 100%;
+        background-color: royalblue;
+        background-image: url(./premium_photo-1737623479045-a6a27357ffa9.avif);
+        background-position: center;
+        background-size: cover;
+       
+        
+    }
+#box{
+    height: 200px;
+    width: 200px;
+    margin-left: 50px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    margin-right: 50px;
+    background-color: royalblue;
+    padding-left: 20px;
+    padding-top: 50px;
+
+    
+}    
+button{
+    margin: 100px;
+    /* padding-left: 20px;
+    padding-right: 20px;
+    padding-bottom: 10px;
+    padding-top: 10px; */
+    padding: 20px 10px;/*(top bottom) (left right)*/
+    font-size: 20px;
+    font-weight: 600;
+    background-color: cadetblue;
+    /* border: none; */
+    border: 2px solid blueviolet;
+    border-radius: 50px;
+}
+#border{
+    height: 150px;
+    width: 150px;
+    background-color: crimson;
+    border: 2px solid rgb(11, 17, 78);
+    border-radius: 50% ;
+}

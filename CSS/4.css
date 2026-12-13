@@ -1,0 +1,30 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+#car1{
+    width: 200px;
+    height: 200px;
+    background-color: brown;
+}
+#car2{
+    width: 240px;
+    height: 370px;
+    background-color:greenyellow;
+    position: absolute;
+    left: 50%;
+    bottom: 82%;
+   
+
+}
+#car3{
+    width: 290px;
+    height: 450px;
+    background-color:blue;
+}
