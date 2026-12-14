@@ -1,0 +1,38 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    height: 100%;
+}
+#parent{
+    height: 100%;
+    width: 100%;
+    background-color:black ;
+    /* overflow: scroll; */
+    display: grid;
+    grid-template-columns: 20% 50% 20% 10% ;
+    grid-template-rows: 30% 50% 10% 10% ;
+    
+}
+.box{
+
+    background-color: crimson;
+    border: 3px solid white;
+}
+.box:nth-child(2n){
+    background-color: blue;
+}
+.box:nth-child(3n){
+    background-color: rgb(32, 80, 8);
+}
+
+/* .box:nth-child(){
+    background-color: yellow;
+} */
+/* .box:nth-child(2n-1){
+    background-color: blueviolet;
+} */

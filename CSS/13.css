@@ -17,11 +17,20 @@ html, body {
     display: flex;
     gap: 20px
     ;
-    flex-wrap: wrap;
-    justify-content: space-evenly;
-    overflow: scroll;
+    flex-wrap: nowrap;
+    /* justify-content: space-evenly; */
+    overflow: auto;
     
 }
+#main::-webkit-scrollbar{
+    /* display: none; */
+    background-color: transparent;
+    height: 20px;
+}
+#main::-webkit-scrollbar-thumb{
+    background-color: blue;
+}
+
 .card {
     height: 300px;
     width: 350px;
@@ -29,6 +38,8 @@ html, body {
    border-radius: 10px;
    overflow: hidden;
     position: relative;
+    flex-shrink: 0;
+
     
     
 }
