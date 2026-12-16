@@ -23,7 +23,7 @@ main{
     section:hover{
         flex-grow: 3;
         transition: all 0.7s cubic-bezier(0.19, 1, 0.22, 1);
-        cursor: pointer;
+        cursor: ;
     }
     section:nth-child(1){
         background-image: url(./1.jpg);
