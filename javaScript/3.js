@@ -14,7 +14,9 @@ else {
     else if(isNaN(age)){
         console.error("plz enter a valid number!!")
     }
-    
+    else if(age<0){
+        console.log("negative age not valid")
+    }
     else{
     console.log("`not eligible `");
     }
