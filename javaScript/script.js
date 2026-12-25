@@ -13,7 +13,9 @@
 // a="harsh bhai kaise ho"
 // b=a.slice(6,10);
 // console.log(b);
-b="harsh rohilla"
+b="harsh rohilla";
+a=typeof b ;
+console.log(a);
 console.log(`I am ${b}`);
 console.log(`I am ${2+2}`);
 c=b.split();
