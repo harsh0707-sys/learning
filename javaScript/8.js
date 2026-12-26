@@ -11,7 +11,7 @@ for(let j =1 ; j<51 ; j++){
         sum+=j;
     }
 }
-console.log(`sum of all odd no. from 1 10 50 is ${sum}`);
+console.log(`sum of all odd no. from 1 to 50 is ${sum}`);
 
 
 
@@ -35,3 +35,15 @@ for(let i = 0 ; i<21 ;i++){
         count++;
     }
 }
+
+
+
+let num;
+let count1=0;
+for(let i=1 ;i<6 ; i++){
+    num=+prompt(`Enter number ${i}`);
+    if(num>0){
+        count1++;
+    }
+}
+console.log(`total +ve no. are ${count1}`);

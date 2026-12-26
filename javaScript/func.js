@@ -1,0 +1,139 @@
+// // function declaration
+// function abcd (){
+//     console.log("abcd")
+// }
+// abcd();
+
+// // fucntion expression
+//  let abc = function(){
+//     console.log("abc")
+//  }
+
+//  abc();
+
+// //  fat arrow function
+
+// let ab = ()=>{
+//     console.log("arrow");
+// }
+// ab();
+
+
+//parametric function
+function dance (v1){
+     console.log(`${v1} naach raha hai!!`);
+}
+
+dance("horse");
+dance("donkey");
+dance("harsh");
+
+
+
+function add(a,b){
+    console.log(a+b);
+}
+
+add(1,2);
+add(10,30);
+
+//default parameters
+function add(a=0,b=0){
+    console.log(a+b);
+}
+
+add();
+
+//jab arguments kai saare ho to humein utne hi parameter banaane padege, issey bachne ke liye , hum rest ka use karte hai"..." agar "..." function ke parameter space mein lage to vo rest operator hai and agar vo arrays and objects mein lage to wo spread operator hai
+//rest parameter
+function abcd(...val){
+    console.log(val);
+}
+
+abcd(1,2,3,4,5,6,7,8,9,10)
+
+function abc(a,b,c,...val){
+    console.log(a,b,c,val);
+}
+abc(1,2,3,4,5,6,7,8,9,0);
+
+//return matlab jaha se aaye ho wahi daal denge
+ function abcd(v){
+    return 12 + v; 
+
+ }
+ let val1=abcd(10);
+ console.log(val1);
+
+//  first class function  --> functions ko values ki tarah treat kar sakte hai
+function harsh(val2){
+    val2();
+}
+
+harsh(function(){
+    console.log("hey");
+});
+
+// higher order function vo hota jo return kare  function ya fir accept kare ek function apne parameter mein
+
+// syntax1
+// function hars(val3){
+
+// }
+// hars(function(){
+
+// });
+
+// syntax2
+ function har(){
+    return function(){
+        console.log("heyhey");
+    };
+ }
+
+ har ()();
+
+//  pure vs impure functions
+
+// aise function jo ki bahar ki value ko naa badle wo hai pure function
+let a = 12;
+function ha(){
+    console.log("heheheh");
+}
+
+// aise function jo baahar ki value ko badal de wo hai impure functions
+
+let b = 12;
+function h(){
+    a++;
+    console.log(a);
+}
+
+// closures -> ek function jo return kare ek aur function aur return hone waala function hamesha use karenge parent function ka koi variable
+
+function hh(){
+    let a = 12;
+    return function(){
+        console.log(a);
+    }
+}
+
+// lexical scoping -> Lexical scoping ka matlab hai ki ek function kin variables ko access kar sakta hai, ye depend karta hai ki function code mein kahan define kiya gaya hai, na ki kahan call kiya gaya hai.
+
+function aa(){
+    let a = 12;
+    function aaa(){
+        let b = 13;
+        function aaaa(){
+            let c = 14 ;
+        }
+    }
+}
+
+// IIFE(immediately invoked function expressions)->IIFE ek aisa function hota hai jo define hote hi automatically execute ho jata hai.
+
+// Isko call karne ke liye alag se function name use nahi karna padta.
+
+(function(){
+   console.log("heyheye")
+})();
