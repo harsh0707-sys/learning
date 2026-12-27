@@ -65,14 +65,21 @@ abc(1,2,3,4,5,6,7,8,9,0);
  let val1=abcd(10);
  console.log(val1);
 
-//  first class function  --> functions ko values ki tarah treat kar sakte hai
-function harsh(val2){
-    val2();
-}
+//  first class function  -->ye ek concept hai jisme functions ko values ki tarah treat kar sakte hai
+//1.example
+// function harsh(val2){
+//     val2();
+// }
 
-harsh(function(){
-    console.log("hey");
-});
+// harsh(function(){
+//     console.log("hey");
+// });
+//2.example
+//let abc = function(){
+//     console.log("abc")
+//  }
+
+
 
 // higher order function vo hota jo return kare  function ya fir accept kare ek function apne parameter mein
 
@@ -118,7 +125,7 @@ function hh(){
     }
 }
 
-// lexical scoping -> Lexical scoping ka matlab hai ki ek function kin variables ko access kar sakta hai, ye depend karta hai ki function code mein kahan define kiya gaya hai, na ki kahan call kiya gaya hai.
+// lexical scoping -> (ye ek rule hai) Lexical scoping ka matlab hai ki ek function kin variables ko access kar sakta hai, ye depend karta hai ki function code mein kahan define kiya gaya hai, na ki kahan call kiya gaya hai.
 
 function aa(){
     let a = 12;
@@ -137,3 +144,44 @@ function aa(){
 (function(){
    console.log("heyheye")
 })();
+
+// agar aapne parameter banaaye and aapne unme arguments nahi bheje to fir vo value parameter ki undefined ho jaayegi
+
+function hhh(a,b,c,d){
+    console.log(a,b,c,d);
+}
+hhh();
+
+//destructured
+
+function ahh({name , age}){
+    console.log(name,age);
+}
+ahh({name:"harsh" , age: 21});
+
+// spread
+function ahhh(a,b,c,d){
+    console.log(a,b,c,d);
+}
+
+let arr = [1,2,3,4];
+ahhh(...arr);
+
+//nested function
+
+function ha(){
+    function hah(){
+        console.log("nested");
+    }
+    hah();
+}
+ha();
+
+//anonymous function -> jiska koi naam nah ho
+// callback function
+function bb(){
+
+}
+bb(function(){//function given as argument in known as callback function
+
+})
