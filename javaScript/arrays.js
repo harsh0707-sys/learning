@@ -129,3 +129,8 @@ let va = ha.find(function(val){
  let arr5=[...arr4]
  console.log(arr4);
  console.log(arr5);
+
+ //indexOf
+
+ let e = arr4.indexOf(6);
+ console.log(e);
