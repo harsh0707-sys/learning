@@ -185,3 +185,16 @@ function bb(){
 bb(function(){//function given as argument in known as callback function
 
 })
+
+//this keyword
+//this ek aisa keyword hai jo ki dynamic hai iski value badal jati hai bar bar
+
+console.log(this);// iski abhi value window hai
+
+let obj = {
+    name: "harsh",
+    fnc:function(){
+        console.log(this);// ab this object return karega
+    },
+};
+obj.fnc();
