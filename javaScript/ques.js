@@ -253,4 +253,47 @@ obj1.func();
  console.log(user1);
  user1.admin="hahahah";
 
- 
+ //ques-22
+ function repeat(fn, n) {
+    for (let i = 1; i <= n; i++) {
+        fn();
+    }
+}
+
+function sayHello() {
+    console.log("Hello Harsh!");
+}
+
+repeat(sayHello, 5);
+
+//ques-23
+function delayMessage(msg, time) {
+    setTimeout(function () {
+        console.log(msg);
+    }, time);
+}
+
+delayMessage("Hello Harsh!", 2000);
+
+//ques-24
+function createUser(name) {
+    return function (newName) {
+        if (newName) {
+            name = newName;
+        }
+        else {
+            console.log(name);
+        }
+    };
+}
+
+let user = createUser("Harsh");
+
+// View name
+user();           // Harsh
+
+// Update name
+user("Rahul");
+
+// View updated name
+user();           // Rahul
