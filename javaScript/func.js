@@ -198,3 +198,10 @@ let obj = {
     },
 };
 obj.fnc();
+
+//range between 0 to 1 
+var a4 = Math.random()*100;
+//math.floor() jo no. decimal mein hai uske js uss se chota jo bhi integer hoga usko return karega let say a = 4.2 so js chota no jo integer ho that is 4 so math.floor() 4 return karega
+var b4 = Math.floor(a4);
+console.log(a4);
+console.log(b4);
