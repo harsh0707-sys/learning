@@ -1,0 +1,60 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Helvetica, Arial, sans-serif;
+    color: black;
+}
+
+html, body {
+    width: 100%;
+    height: 100%;
+}
+main{
+    height: 100%;
+    width: 100%;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.card{
+    background-color: white;
+    width: 200px;
+    padding: 20px;
+    border-radius: 10px;
+    position: relative;
+    
+
+}
+.card img{
+    width: 100% ;
+    height: 200px;
+    object-fit: cover;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+.card h2{
+    font-size: 20px;
+    text-align: center;
+}
+.card i {
+    position:absolute;
+    top: 50%;
+    left: 50%;
+    font-size: 50px;
+    opacity: 0;
+    color: white;
+    background: url(https://imgs.search.brave.com/cvNrhhqs-duZ1pmpaFTOmyENZSG5bHsCIL3GNx8ArQY/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pbWcu/bWFnbmlmaWMuY29t/L2ZyZWUtdmVjdG9y/L2luc3RhZ3JhbS1i/YWNrZ3JvdW5kLWdy/YWRpZW50LWNvbG9y/c18yMy0yMTQ3ODIx/ODgzLmpwZz9zZW10/PWFpc19oeWJyaWQm/dz03NDAmcT04MA);
+
+    background-size: cover;
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    transform: translate(-50%,-50%) scale(0) rotate(-60deg) ;
+    transition: all cubic-bezier(.65,1,.77,1.44) 0.4s ;
+}
+.card div{
+    position: relative;
+    overflow: hidden;
+}
