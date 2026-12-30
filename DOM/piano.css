@@ -1,0 +1,118 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #252525;
+    font-family: Arial, sans-serif;
+}
+
+.piano {
+    display: grid;
+    grid-template-columns: 0.75fr 1fr 0.75fr 1fr 0.75fr 1fr ;
+    /* position: relative; */
+
+    width: 100%;
+    padding: 20px;
+    background-color: #111;
+    border-radius: 10px;
+}
+#grp1, #grp2, #grp3,
+#grp4, #grp5, #grp6 {
+    display: flex;
+    position: relative;
+    
+    }
+
+ .white {
+    flex: 1;
+    min-width: 0;
+    height: 220px;
+    background-color: white;
+    color: black;
+    border: 1px solid black;
+    border-radius: 0 0 5px 5px;
+    
+}
+.white:active{
+    
+    background-color: lightgrey;
+}
+.key {
+    cursor: pointer;
+    user-select: none;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    padding-bottom: 15px;
+}
+.black{
+    position: absolute;
+    height: 180px;
+    width: 15%;
+    background-color: black;
+    color: white;
+    border-radius: 0 0 5px 5px;
+    z-index: 2;
+    transform: translate(-50%);
+    
+}
+.black:active{
+    background-color: #444;
+}
+/* .black {
+    position: absolute;
+    top: 0;
+    width: 15%;
+    height: 130px;
+    background-color: black;
+    color: white;
+    border-radius: 0 0 5px 5px;
+    z-index: 2;
+    transform: translateX(-50%);
+} */
+
+/* 3 white keys wale groups */
+#grp1 .black:nth-child(2),
+#grp3 .black:nth-child(2),
+#grp5 .black:nth-child(2) {
+    left: 33.333%;
+}
+
+#grp1 .black:nth-child(4),
+#grp3 .black:nth-child(4),
+#grp5 .black:nth-child(4) {
+    left: 66.667%;
+}
+
+/* 4 white keys wale groups */
+#grp2 .black,
+#grp4 .black,
+#grp6 .black {
+    width: 11.25%;
+}
+
+#grp2 .black:nth-child(2),
+#grp4 .black:nth-child(2),
+#grp6 .black:nth-child(2) {
+    left: 25%;
+}
+
+#grp2 .black:nth-child(4),
+#grp4 .black:nth-child(4),
+#grp6 .black:nth-child(4) {
+    left: 50%;
+}
+
+#grp2 .black:nth-child(6),
+#grp4 .black:nth-child(6),
+#grp6 .black:nth-child(6) {
+    left: 75%;
+}
+    
