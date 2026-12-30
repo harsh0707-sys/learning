@@ -2,7 +2,7 @@ let img = document.querySelector('img');
 let love = document.querySelector('#love');
 
 let i = 0;
-img.addEventListener('click',function(){
+img.addEventListener('dblclick',function(){
     love.style.opacity=0.7;
     love.style.transform =' translate(-50%,-50%) scale(1) rotate(0deg) ';
     if(i%2===0){

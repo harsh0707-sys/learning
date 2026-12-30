@@ -1,0 +1,26 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Helvetica, Arial, sans-serif;
+    color: white;
+}
+
+html, body {
+    width: 100%;
+    height: 100%;
+}
+body{
+    background-color: black;
+    cursor: none;
+}
+#main{
+    height: 200%;
+    width: 100%;
+    /* background-color: #172227; */
+}
+#cursor{
+    height: 20px;
+    position: fixed;
+    transform: translate(-50%,-50%);
+}
