@@ -108,23 +108,31 @@ button:active{
     /* background: linear-gradient(to right ,transparent,black); */
 
 }
-.right h4{
+/* .right h4{
     cursor: pointer;
-}
+} */
 .right i{
     font-size: 20px;
     font-weight: 400;
 }
 .right h6{
     font-weight: 400;
-    user-select:none;
+    
 }
 .right>div{
     display: flex;
     flex-direction: column;
     justify-content: center;
+    width: 40px;
+    cursor: pointer;
 
-}
+ }
 .love{
     color: red;
 }
+.right>div h4{
+    pointer-events: none;
+} 
+.right>div h6{
+    pointer-events: none;
+} 

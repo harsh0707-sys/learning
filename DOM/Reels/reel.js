@@ -1,3 +1,4 @@
+
 const reels = [
     {
         username: "rohan.dev",
@@ -110,9 +111,11 @@ const reels = [
         isFollowed: false
     }
 ];
+let allreels = document.querySelector('.all-reels');
 
-sum ="";
-reels.forEach(function(val){
+function addData(){
+    sum ="";
+reels.forEach(function(val,idx){
     sum = sum + `   <div class="reel">
                     <video autoplay loop muted src="${val.video}"></video>
                     <div class="bottom">
@@ -125,7 +128,7 @@ reels.forEach(function(val){
                         <h3>${val.caption}</h3>
                     </div>
                     <div class="right">
-                        <div class="like">
+                        <div id="${idx}" class="like">
                             <h4 class="like-icon ">${val.isLiked?'<i class="love ri-heart-3-fill"></i>':'<i class="ri-heart-3-line"></i>'}
                             
                             </h4>
@@ -154,6 +157,23 @@ reels.forEach(function(val){
 })
 
 
-let allreels = document.querySelector('.all-reels');
 
 allreels.innerHTML=sum;
+}
+
+addData();
+
+allreels.addEventListener('click',function(val){
+    if(reels[val.target.id].isLiked=== true){
+        reels[val.target.id].isLiked = false;
+        reels[val.target.id].likeCount--;
+          addData();
+    }
+    else{
+        reels[val.target.id].isLiked = true;
+         reels[val.target.id].likeCount++;
+         addData();
+    }
+    
+  
+})
