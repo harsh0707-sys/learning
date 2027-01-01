@@ -157,3 +157,27 @@ button:active{
 .mute:active{
     scale: 0.95;
 }
+.pause{
+    
+    border-radius: 50%;
+    height: 50px;
+    width: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    opacity: 0.4;
+   
+
+}
+.pause i{
+    font-size: 50px;
+    pointer-events: none;
+}
+.pause:active{
+    scale: 0.95;
+}

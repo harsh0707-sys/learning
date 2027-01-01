@@ -1,7 +1,7 @@
 
 const reels = [
     {
-        isMuted: false,
+        isMuted: true,
         username: "rohan.dev",
         likeCount: 12400,
         isLiked: false,
@@ -10,10 +10,11 @@ const reels = [
         video: "video1.mp4",
         userprofile: "https://i.pravatar.cc/150?img=12",
         shareCount: 125,
-        isFollowed: true
+        isFollowed: true,
+        isPaused:false
     },
     {
-        isMuted: false,
+        isMuted: true,
         username: "ananya.travels",
         likeCount: 28500,
         isLiked: true,
@@ -22,10 +23,11 @@ const reels = [
         video: "video2.mp4",
         userprofile: "https://i.pravatar.cc/150?img=47",
         shareCount: 284,
-        isFollowed: false
+        isFollowed: false,
+        isPaused:false
     },
     {
-        isMuted: false,
+        isMuted: true,
         username: "arjun.fitness",
         likeCount: 18300,
         isLiked: false,
@@ -34,10 +36,11 @@ const reels = [
         video: "video3.mp4",
         userprofile: "https://i.pravatar.cc/150?img=15",
         shareCount: 198,
-        isFollowed: true
+        isFollowed: true,
+        isPaused:false
     },
     {
-       isMuted: false,
+       isMuted: true,
         username: "sneha.creates",
         likeCount: 9700,
         isLiked: true,
@@ -46,7 +49,8 @@ const reels = [
         video: "1.mp4 ",
         userprofile: "https://i.pravatar.cc/150?img=44",
         shareCount: 87,
-        isFollowed: false
+        isFollowed: false,
+        isPaused:false
     },
     {
         username: "vikram.visuals",
@@ -57,7 +61,8 @@ const reels = [
         video: "2.mp4",
         userprofile: "https://i.pravatar.cc/150?img=33",
         shareCount: 456,
-        isFollowed: true
+        isFollowed: true,
+        isPaused:false
     },
     {
         isMuted: false,
@@ -69,7 +74,8 @@ const reels = [
         video: "3.mp4",
         userprofile: "https://i.pravatar.cc/150?img=45",
         shareCount: 231,
-        isFollowed: false
+        isFollowed: false,
+        isPaused:false
     },
     {
         isMuted: false,
@@ -81,7 +87,8 @@ const reels = [
         video: "4.mp4",
         userprofile: "https://i.pravatar.cc/150?img=11",
         shareCount: 312,
-        isFollowed: true
+        isFollowed: true,
+        isPaused:false
     },
     {
         isMuted: false,
@@ -93,7 +100,8 @@ const reels = [
         video: "5.mp4",
         userprofile: "https://i.pravatar.cc/150?img=48",
         shareCount: 156,
-        isFollowed: false
+        isFollowed: false,
+        isPaused:false
     },
     {
         isMuted: false,
@@ -105,7 +113,8 @@ const reels = [
         video: "6.mp4",
         userprofile: "https://i.pravatar.cc/150?img=13",
         shareCount: 378,
-        isFollowed: true
+        isFollowed: true,
+        isPaused:false
     },
     {
         isMuted: false,
@@ -117,7 +126,8 @@ const reels = [
         video: "7.mp4",
         userprofile: "https://i.pravatar.cc/150?img=49",
         shareCount: 205,
-        isFollowed: false
+        isFollowed: false,
+        isPaused:false
     }
 ];
 let allreels = document.querySelector('.all-reels');
@@ -128,10 +138,9 @@ function addData(){
     sum ="";
 reels.forEach(function(val,idx){
     sum = sum + `   <div class="reel">
-                    <video autoplay loop ${val.isMuted?'muted':''} src="${val.video}"></video>
-                    <div class="mute" id="${idx}">${val.isMuted?'<i class="ri-volume-mute-fill"></i>':'<i class="ri-volume-up-fill"></i>'}
-                    
-                </div>
+                    <video ${val.isPaused ? '':'autoplay'} loop ${val.isMuted?'muted':''} src="${val.video}" class="video" id='${idx}'></video>
+                    <div class="mute" id="${idx}">${val.isMuted?'<i class="ri-volume-mute-fill"></i>':'<i class="ri-volume-up-fill"></i>'} </div>
+                    <div class="pause" id="${idx}">${val.isPaused ? '<i class="ri-pause-circle-line"></i>':''}</div>
                     <div class="bottom">
                         <div class="user">
                             <img src="${val.userprofile}" alt="">
@@ -207,6 +216,14 @@ allreels.addEventListener('click',function(val){
                 reels[val.target.id].isMuted=true;
             }
         } 
+        if(val.target.className==='video'){
+            if(reels[val.target.id].isPaused===false){
+                reels[val.target.id].isPaused=true;
+            }
+            else{
+                reels[val.target.id].isPaused=false;
+            }
+        }
         addData();
   
 })
